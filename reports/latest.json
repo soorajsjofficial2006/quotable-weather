@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "weather": {
     "ok": true,
-    "city": "Spitalfields",
+    "city": "Bermondsey",
     "country": "United Kingdom",
-    "temp_c": "8",
-    "feels_c": "5",
-    "condition": "Light rain",
-    "humidity": "91",
-    "wind_kph": "23"
+    "temp_c": "10",
+    "feels_c": "8",
+    "condition": "Clear ",
+    "humidity": "81",
+    "wind_kph": "12"
   },
   "quote": {
     "ok": true,
-    "quote": "However difficult life may seem, there is always something you can do and succeed at.",
-    "author": "Stephen Hawking"
+    "quote": "Adventure is worthwhile in itself.",
+    "author": "Amelia Earhart"
   }
 }
