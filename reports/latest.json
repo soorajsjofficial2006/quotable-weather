@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "weather": {
     "ok": true,
-    "city": "Bermondsey",
+    "city": "London",
     "country": "United Kingdom",
-    "temp_c": "10",
-    "feels_c": "8",
-    "condition": "Clear ",
-    "humidity": "81",
-    "wind_kph": "12"
+    "temp_c": "11",
+    "feels_c": "7",
+    "condition": "Light drizzle",
+    "humidity": "87",
+    "wind_kph": "23"
   },
   "quote": {
     "ok": true,
-    "quote": "Adventure is worthwhile in itself.",
-    "author": "Amelia Earhart"
+    "quote": "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat.",
+    "author": "Sun Tzu"
   }
 }
