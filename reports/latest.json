@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "weather": {
     "ok": true,
     "city": "London",
     "country": "United Kingdom",
-    "temp_c": "11",
-    "feels_c": "7",
-    "condition": "Light drizzle",
-    "humidity": "87",
-    "wind_kph": "23"
+    "temp_c": "13",
+    "feels_c": "10",
+    "condition": "Patchy rain nearby",
+    "humidity": "90",
+    "wind_kph": "18"
   },
   "quote": {
     "ok": true,
-    "quote": "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat.",
-    "author": "Sun Tzu"
+    "quote": "Success is nothing more than a few simple disciplines practiced every day.",
+    "author": "Jim Rohn"
   }
 }
