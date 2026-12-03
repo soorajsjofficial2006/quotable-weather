@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "weather": {
     "ok": true,
-    "city": "London",
+    "city": "Spitalfields",
     "country": "United Kingdom",
-    "temp_c": "13",
-    "feels_c": "10",
+    "temp_c": "9",
+    "feels_c": "7",
     "condition": "Patchy rain nearby",
     "humidity": "90",
-    "wind_kph": "18"
+    "wind_kph": "13"
   },
   "quote": {
     "ok": true,
-    "quote": "Success is nothing more than a few simple disciplines practiced every day.",
-    "author": "Jim Rohn"
+    "quote": "No one ever is defeated until defeat has been accepted as a reality.",
+    "author": "Napoleon Hill"
   }
 }
