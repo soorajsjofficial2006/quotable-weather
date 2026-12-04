@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "weather": {
     "ok": true,
-    "city": "Spitalfields",
+    "city": "Lambeth",
     "country": "United Kingdom",
-    "temp_c": "9",
-    "feels_c": "7",
+    "temp_c": "11",
+    "feels_c": "11",
     "condition": "Patchy rain nearby",
     "humidity": "90",
-    "wind_kph": "13"
+    "wind_kph": "4"
   },
   "quote": {
     "ok": true,
-    "quote": "No one ever is defeated until defeat has been accepted as a reality.",
-    "author": "Napoleon Hill"
+    "quote": "Simplicity is the glory of expression.",
+    "author": "Walt Whitman"
   }
 }
