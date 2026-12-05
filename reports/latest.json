@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "weather": {
     "ok": true,
-    "city": "Lambeth",
+    "city": "London",
     "country": "United Kingdom",
-    "temp_c": "11",
-    "feels_c": "11",
+    "temp_c": "9",
+    "feels_c": "8",
     "condition": "Patchy rain nearby",
-    "humidity": "90",
+    "humidity": "85",
     "wind_kph": "4"
   },
   "quote": {
     "ok": true,
-    "quote": "Simplicity is the glory of expression.",
-    "author": "Walt Whitman"
+    "quote": "Only put off until tomorrow what you are willing to die having left undone.",
+    "author": "Pablo Picasso"
   }
 }
