@@ -1,20 +1,20 @@
 ================================
        PULSE DAILY SUMMARY      
 ================================
-Generated: 2026-12-05 16:47 UTC
+Generated: 2026-12-06 16:47 UTC
 
 ── WEATHER ─────────────────────
-Location : London, United Kingdom
-Condition: Patchy rain nearby
+Location : Strand, United Kingdom
+Condition: Overcast 
 Temp     : 9°C (feels 8°C)
-Humidity : 85%
-Wind     : 4 km/h
+Humidity : 80%
+Wind     : 6 km/h
 
 ── QUOTE ───────────────────────
-"Only put off until tomorrow what you are willing to die having left undone."
-  — Pablo Picasso
+"The only way to do great work is to love what you do."
+  — Steve Jobs
 
 ── STATUS ──────────────────────
 weather_api : OK
-quote_api   : OK
+quote_api   : OK (fallback)
 ================================

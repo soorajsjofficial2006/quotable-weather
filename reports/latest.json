@@ -1,18 +1,20 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "weather": {
     "ok": true,
-    "city": "London",
+    "city": "Strand",
     "country": "United Kingdom",
     "temp_c": "9",
     "feels_c": "8",
-    "condition": "Patchy rain nearby",
-    "humidity": "85",
-    "wind_kph": "4"
+    "condition": "Overcast ",
+    "humidity": "80",
+    "wind_kph": "6"
   },
   "quote": {
     "ok": true,
-    "quote": "Only put off until tomorrow what you are willing to die having left undone.",
-    "author": "Pablo Picasso"
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "fallback": true,
+    "error": "<urlopen error timed out>"
   }
 }
