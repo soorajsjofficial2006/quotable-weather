@@ -1,0 +1,20 @@
+================================
+       PULSE DAILY SUMMARY      
+================================
+Generated: 2026-12-08 20:00 UTC
+
+── WEATHER ─────────────────────
+Location : Soho, United Kingdom
+Condition: Overcast 
+Temp     : 7°C (feels 6°C)
+Humidity : 86%
+Wind     : 9 km/h
+
+── QUOTE ───────────────────────
+"The only way to do great work is to love what you do."
+  — Steve Jobs
+
+── STATUS ──────────────────────
+weather_api : OK
+quote_api   : OK (fallback)
+================================

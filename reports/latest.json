@@ -1,18 +1,20 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "weather": {
     "ok": true,
-    "city": "Strand",
+    "city": "Soho",
     "country": "United Kingdom",
     "temp_c": "7",
-    "feels_c": "5",
+    "feels_c": "6",
     "condition": "Overcast ",
-    "humidity": "84",
-    "wind_kph": "4"
+    "humidity": "86",
+    "wind_kph": "9"
   },
   "quote": {
     "ok": true,
-    "quote": "The only man who never makes mistakes is the man who never does anything.",
-    "author": "Theodore Roosevelt"
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "fallback": true,
+    "error": "<urlopen error timed out>"
   }
 }
