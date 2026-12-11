@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "weather": {
     "ok": true,
-    "city": "Soho",
+    "city": "Strand",
     "country": "United Kingdom",
-    "temp_c": "11",
-    "feels_c": "9",
-    "condition": "Partly Cloudy ",
-    "humidity": "91",
-    "wind_kph": "14"
+    "temp_c": "8",
+    "feels_c": "7",
+    "condition": "Light drizzle",
+    "humidity": "87",
+    "wind_kph": "11"
   },
   "quote": {
     "ok": true,
