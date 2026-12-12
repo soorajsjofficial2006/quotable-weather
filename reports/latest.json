@@ -1,20 +1,18 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "weather": {
     "ok": true,
-    "city": "Strand",
+    "city": "Spitalfields",
     "country": "United Kingdom",
-    "temp_c": "8",
-    "feels_c": "7",
-    "condition": "Light drizzle",
-    "humidity": "87",
-    "wind_kph": "11"
+    "temp_c": "2",
+    "feels_c": "-1",
+    "condition": "Partly Cloudy ",
+    "humidity": "81",
+    "wind_kph": "4"
   },
   "quote": {
     "ok": true,
-    "quote": "The only way to do great work is to love what you do.",
-    "author": "Steve Jobs",
-    "fallback": true,
-    "error": "<urlopen error timed out>"
+    "quote": "The giving of love is an education in itself.",
+    "author": "Eleanor Roosevelt"
   }
 }
