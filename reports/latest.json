@@ -2,17 +2,17 @@
   "date": "2026-12-12",
   "weather": {
     "ok": true,
-    "city": "Spitalfields",
+    "city": "Strand",
     "country": "United Kingdom",
-    "temp_c": "2",
-    "feels_c": "-1",
-    "condition": "Partly Cloudy ",
-    "humidity": "81",
-    "wind_kph": "4"
+    "temp_c": "10",
+    "feels_c": "8",
+    "condition": "Overcast ",
+    "humidity": "95",
+    "wind_kph": "15"
   },
   "quote": {
     "ok": true,
-    "quote": "The giving of love is an education in itself.",
-    "author": "Eleanor Roosevelt"
+    "quote": "The quality of your life is the quality of your relationships.",
+    "author": "Tony Robbins"
   }
 }
