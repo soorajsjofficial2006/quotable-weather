@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "weather": {
     "ok": true,
-    "city": "Pimlico",
+    "city": "Newington",
     "country": "United Kingdom",
-    "temp_c": "6",
-    "feels_c": "4",
+    "temp_c": "12",
+    "feels_c": "10",
     "condition": "Overcast ",
-    "humidity": "90",
-    "wind_kph": "10"
+    "humidity": "87",
+    "wind_kph": "15"
   },
   "quote": {
     "ok": true,
-    "quote": "Education breeds confidence. Confidence breeds hope. Hope breeds peace.",
-    "author": "Confucius"
+    "quote": "Keep your eyes on the goal, and just keep taking the next step towards completing it.",
+    "author": "John Carmack"
   }
 }
