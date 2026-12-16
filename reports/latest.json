@@ -2,17 +2,17 @@
   "date": "2026-12-16",
   "weather": {
     "ok": true,
-    "city": "Strand",
+    "city": "London",
     "country": "United Kingdom",
-    "temp_c": "12",
+    "temp_c": "10",
     "feels_c": "9",
-    "condition": "Patchy rain nearby",
-    "humidity": "85",
-    "wind_kph": "19"
+    "condition": "Moderate rain",
+    "humidity": "89",
+    "wind_kph": "9"
   },
   "quote": {
     "ok": true,
-    "quote": "Act the way you want to be and soon you'll be the way you act.",
-    "author": "Les Brown"
+    "quote": "Our truest life is when we are in dreams awake.",
+    "author": "Henry David Thoreau"
   }
 }
