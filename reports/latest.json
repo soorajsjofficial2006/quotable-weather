@@ -1,18 +1,20 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "weather": {
     "ok": true,
     "city": "London",
     "country": "United Kingdom",
     "temp_c": "10",
-    "feels_c": "9",
-    "condition": "Moderate rain",
-    "humidity": "89",
-    "wind_kph": "9"
+    "feels_c": "7",
+    "condition": "Patchy rain nearby",
+    "humidity": "81",
+    "wind_kph": "17"
   },
   "quote": {
     "ok": true,
-    "quote": "Our truest life is when we are in dreams awake.",
-    "author": "Henry David Thoreau"
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "fallback": true,
+    "error": "<urlopen error timed out>"
   }
 }

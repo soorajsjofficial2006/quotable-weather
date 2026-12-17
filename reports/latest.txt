@@ -1,20 +1,20 @@
 ================================
        PULSE DAILY SUMMARY      
 ================================
-Generated: 2026-12-16 18:37 UTC
+Generated: 2026-12-17 14:51 UTC
 
 ── WEATHER ─────────────────────
 Location : London, United Kingdom
-Condition: Moderate rain
-Temp     : 10°C (feels 9°C)
-Humidity : 89%
-Wind     : 9 km/h
+Condition: Patchy rain nearby
+Temp     : 10°C (feels 7°C)
+Humidity : 81%
+Wind     : 17 km/h
 
 ── QUOTE ───────────────────────
-"Our truest life is when we are in dreams awake."
-  — Henry David Thoreau
+"The only way to do great work is to love what you do."
+  — Steve Jobs
 
 ── STATUS ──────────────────────
 weather_api : OK
-quote_api   : OK
+quote_api   : OK (fallback)
 ================================
