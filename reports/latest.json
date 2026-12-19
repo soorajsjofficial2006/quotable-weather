@@ -1,20 +1,18 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "weather": {
     "ok": true,
-    "city": "Holborn",
+    "city": "Newington",
     "country": "United Kingdom",
-    "temp_c": "10",
-    "feels_c": "9",
-    "condition": "Cloudy",
-    "humidity": "94",
-    "wind_kph": "11"
+    "temp_c": "9",
+    "feels_c": "7",
+    "condition": "Partly cloudy",
+    "humidity": "87",
+    "wind_kph": "17"
   },
   "quote": {
     "ok": true,
-    "quote": "The only way to do great work is to love what you do.",
-    "author": "Steve Jobs",
-    "fallback": true,
-    "error": "<urlopen error timed out>"
+    "quote": "Some people are old at 18 and some are young at 90. Time is a concept that humans created.",
+    "author": "Yoko Ono"
   }
 }
