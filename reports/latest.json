@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "weather": {
     "ok": true,
-    "city": "Newington",
+    "city": "London",
     "country": "United Kingdom",
-    "temp_c": "9",
-    "feels_c": "7",
-    "condition": "Partly cloudy",
-    "humidity": "87",
-    "wind_kph": "17"
+    "temp_c": "7",
+    "feels_c": "4",
+    "condition": "Cloudy",
+    "humidity": "93",
+    "wind_kph": "16"
   },
   "quote": {
     "ok": true,
-    "quote": "Some people are old at 18 and some are young at 90. Time is a concept that humans created.",
-    "author": "Yoko Ono"
+    "quote": "If I can pay the bills, I'm happy.",
+    "author": "Morgan Wootten"
   }
 }
