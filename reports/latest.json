@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "weather": {
     "ok": true,
-    "city": "London",
+    "city": "Soho",
     "country": "United Kingdom",
-    "temp_c": "7",
-    "feels_c": "4",
-    "condition": "Cloudy",
+    "temp_c": "8",
+    "feels_c": "5",
+    "condition": "Light rain",
     "humidity": "93",
-    "wind_kph": "16"
+    "wind_kph": "18"
   },
   "quote": {
     "ok": true,
-    "quote": "If I can pay the bills, I'm happy.",
-    "author": "Morgan Wootten"
+    "quote": "Watch your character; it becomes your destiny.",
+    "author": "Tibetan Proverb"
   }
 }
