@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "weather": {
     "ok": true,
-    "city": "Soho",
+    "city": "Spitalfields",
     "country": "United Kingdom",
-    "temp_c": "8",
+    "temp_c": "7",
     "feels_c": "5",
-    "condition": "Light rain",
-    "humidity": "93",
-    "wind_kph": "18"
+    "condition": "Sunny",
+    "humidity": "78",
+    "wind_kph": "12"
   },
   "quote": {
     "ok": true,
-    "quote": "Watch your character; it becomes your destiny.",
-    "author": "Tibetan Proverb"
+    "quote": "We are all in the gutter, but some of us are looking at the stars.",
+    "author": "Oscar Wilde"
   }
 }
