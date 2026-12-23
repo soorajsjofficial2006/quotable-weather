@@ -1,18 +1,20 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "weather": {
     "ok": true,
-    "city": "Spitalfields",
+    "city": "London",
     "country": "United Kingdom",
-    "temp_c": "7",
-    "feels_c": "5",
-    "condition": "Sunny",
+    "temp_c": "11",
+    "feels_c": "8",
+    "condition": "Cloudy ",
     "humidity": "78",
-    "wind_kph": "12"
+    "wind_kph": "18"
   },
   "quote": {
     "ok": true,
-    "quote": "We are all in the gutter, but some of us are looking at the stars.",
-    "author": "Oscar Wilde"
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "fallback": true,
+    "error": "<urlopen error timed out>"
   }
 }
