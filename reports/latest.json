@@ -1,20 +1,18 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "weather": {
     "ok": true,
-    "city": "London",
+    "city": "Pimlico",
     "country": "United Kingdom",
-    "temp_c": "11",
-    "feels_c": "8",
-    "condition": "Cloudy ",
-    "humidity": "78",
-    "wind_kph": "18"
+    "temp_c": "12",
+    "feels_c": "9",
+    "condition": "Overcast ",
+    "humidity": "75",
+    "wind_kph": "16"
   },
   "quote": {
     "ok": true,
-    "quote": "The only way to do great work is to love what you do.",
-    "author": "Steve Jobs",
-    "fallback": true,
-    "error": "<urlopen error timed out>"
+    "quote": "Obstacles can't stop you. Problems can't stop you. Most of all, other people can't stop you. Only you can stop you.",
+    "author": "Jeffrey Gitomer"
   }
 }
