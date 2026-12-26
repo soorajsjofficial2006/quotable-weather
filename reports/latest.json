@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "weather": {
     "ok": true,
-    "city": "Spitalfields",
+    "city": "London",
     "country": "United Kingdom",
-    "temp_c": "13",
-    "feels_c": "11",
-    "condition": "Partly Cloudy ",
-    "humidity": "82",
-    "wind_kph": "13"
+    "temp_c": "12",
+    "feels_c": "8",
+    "condition": "Patchy rain nearby",
+    "humidity": "79",
+    "wind_kph": "26"
   },
   "quote": {
     "ok": true,
-    "quote": "The only thing standing between you and your goal is the story you keep telling yourself as to why you can't achieve it.",
-    "author": "Colin R. Davis"
+    "quote": "The big thing is to make a winning effort. I'm not obsessed with wins.",
+    "author": "Morgan Wootten"
   }
 }
