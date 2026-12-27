@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "weather": {
     "ok": true,
-    "city": "London",
+    "city": "Strand",
     "country": "United Kingdom",
-    "temp_c": "12",
-    "feels_c": "8",
-    "condition": "Patchy rain nearby",
-    "humidity": "79",
-    "wind_kph": "26"
+    "temp_c": "9",
+    "feels_c": "7",
+    "condition": "Overcast ",
+    "humidity": "82",
+    "wind_kph": "11"
   },
   "quote": {
     "ok": true,
-    "quote": "The big thing is to make a winning effort. I'm not obsessed with wins.",
-    "author": "Morgan Wootten"
+    "quote": "Human beings believe just as they breathe - in order to survive.",
+    "author": "Carlos Ruiz Zafon"
   }
 }
