@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "weather": {
     "ok": true,
     "city": "Strand",
     "country": "United Kingdom",
-    "temp_c": "8",
-    "feels_c": "6",
-    "condition": "Cloudy ",
-    "humidity": "77",
-    "wind_kph": "13"
+    "temp_c": "10",
+    "feels_c": "8",
+    "condition": "Patchy rain nearby",
+    "humidity": "80",
+    "wind_kph": "17"
   },
   "quote": {
     "ok": true,
-    "quote": "Everyone has oceans to fly, if they have the heart to do it. Is it reckless? Maybe. But what do dreams know of boundaries.",
-    "author": "Amelia Earhart"
+    "quote": "Freedom is the open window through which pours the sunlight of the human spirit and human dignity.",
+    "author": "Herbert Hoover"
   }
 }
