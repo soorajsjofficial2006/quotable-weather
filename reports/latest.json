@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "weather": {
     "ok": true,
     "city": "Strand",
     "country": "United Kingdom",
-    "temp_c": "10",
-    "feels_c": "8",
+    "temp_c": "8",
+    "feels_c": "6",
     "condition": "Patchy rain nearby",
-    "humidity": "80",
-    "wind_kph": "17"
+    "humidity": "74",
+    "wind_kph": "14"
   },
   "quote": {
     "ok": true,
-    "quote": "Freedom is the open window through which pours the sunlight of the human spirit and human dignity.",
-    "author": "Herbert Hoover"
+    "quote": "Nothing external to you has any power over you.",
+    "author": "Ralph Waldo Emerson"
   }
 }
