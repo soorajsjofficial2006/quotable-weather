@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "weather": {
     "ok": true,
-    "city": "London",
+    "city": "Strand",
     "country": "United Kingdom",
-    "temp_c": "7",
-    "feels_c": "4",
-    "condition": "Moderate or heavy rain shower",
-    "humidity": "71",
-    "wind_kph": "20"
+    "temp_c": "3",
+    "feels_c": "-2",
+    "condition": "Sunny",
+    "humidity": "87",
+    "wind_kph": "24"
   },
   "quote": {
     "ok": true,
-    "quote": "People are weird. When we find someone with weirdness that is compatible with ours, we team up and call it love.",
-    "author": "Dr. Seuss"
+    "quote": "The secret to success is to know something nobody else knows.",
+    "author": "David Brinkley"
   }
 }
