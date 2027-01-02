@@ -1,18 +1,18 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "weather": {
     "ok": true,
-    "city": "Strand",
+    "city": "London",
     "country": "United Kingdom",
     "temp_c": "3",
-    "feels_c": "-2",
+    "feels_c": "1",
     "condition": "Sunny",
-    "humidity": "87",
-    "wind_kph": "24"
+    "humidity": "81",
+    "wind_kph": "9"
   },
   "quote": {
     "ok": true,
-    "quote": "The secret to success is to know something nobody else knows.",
-    "author": "David Brinkley"
+    "quote": "Difficult roads often lead to beautiful destinations.",
+    "author": "Unknown"
   }
 }
